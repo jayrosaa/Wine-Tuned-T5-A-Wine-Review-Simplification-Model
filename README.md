@@ -11,7 +11,9 @@ https://huggingface.co/docs/tokenizers/quicktour
 https://www.youtube.com/watch?v=sQUqQddQtB4
 
 **GPT2 Perplexity, RoBERTA-CoLA**
+https://huggingface.co/openai-community/gpt2
 https://huggingface.co/docs/transformers/perplexity
+https://huggingface.co/textattack/roberta-base-CoLA
 https://huggingface.co/docs/transformers/tasks/masked_language_modeling
 https://huggingface.co/docs/transformers/tasks/sequence_classification
 https://huggingface.co/docs/transformers/tasks/translation
