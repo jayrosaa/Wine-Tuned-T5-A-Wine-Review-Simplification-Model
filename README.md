@@ -12,7 +12,8 @@ https://www.youtube.com/watch?v=sQUqQddQtB4
 
 **GPT2 Perplexity, RoBERTA-CoLA**
 https://huggingface.co/docs/transformers/perplexity
-https://huggingface.co/docs/transformers/tasks/sequence_classification
+https://huggingface.co/docs/transformers/tasks/masked_language_modeling
+https://huggingface.co/docs/transformers/tasks/translation
 https://huggingface.co/docs/datasets/loading
 
 **FLAN-T5 Model**
